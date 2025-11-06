@@ -98,11 +98,3 @@ This skill includes the **Enhanced Persona Playbook for ACP** (`Enhanced Persona
 ## Contributing
 
 Contributions are welcome! Please feel free to submit issues or pull requests.
-
-## License
-
-MIT
-
-## Author
-
-Created for building better multi-agentic systems in the ambient code platform.
