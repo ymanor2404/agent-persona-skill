@@ -1,0 +1,55 @@
+﻿The Enhanced Persona Playbook for ACP
+As we build our multi-agent system, the effectiveness of our "sub-agents" depends entirely on the quality of their persona definitions. These personas are not just flavor text; they are the core instruction set that dictates how each agent thinks, analyzes, and, arguably most importantly, collaborates with other agents. A generic persona leads to generic, unhelpful interactions. A deep, role-specific persona enables believable, accurate, and valuable collaboration, ensuring our system's output is more than just the sum of its parts.
+Until now, our team has used fairly generic persona descriptions, which have limited our agents' potential. Recognizing this gap, I initiated a test: I created a "detailed persona" for Ryan the UX Researcher, which was designed to be deeply process-oriented rather than just a list of skills. This new approach was then evaluated against the original "basic persona" to measure the impact. The results were definitive: the detailed persona showed a statistically significant positive impact on agent performance. The basic and detailed persona descriptions can both be found in the other tabs of this document.
+This playbook is the result of that successful experiment. It's a guide for how we can replicate that success across all our agent roles and build a truly intelligent system.
+The Core Principle: From "Who They Are" to "How They Work"
+The key difference between the basic and detailed personas is a shift in focus:
+* The Basic Persona (The "Who"): This was a list of attributes and skills . It defined Ryan as a "methodology expert" who knows "usability testing" and "quantitative research" .
+* The Detailed Persona (The "How"): This is a process-driven framework . It defines how Ryan works by structuring his entire role into operational phases (Discovery, Exploratory, Evaluative, Monitor) .
+The evaluation data shows why this matters. The basic agent proposed irrelevant actions, like surveys with response numbers far outside our scope or a reliance on roles we don't have . The detailed agent, grounded in our actual process, suggested relevant methods like card sorts and heuristic evaluations that fit our workflow .
+
+
+
+
+
+
+The 4-Part Enhancement Framework for Your Persona
+Part 1: Define the Role's "Problem Space"
+Start by defining the types of questions your role is responsible for answering. This frames the agent's entire purpose.
+* In Ryan's Persona: "As researchers, we answer the following kinds of questions..." followed by lists for "generative" (Who are the users?) and "evaluative" (Is it usable?) questions.
+* Your Action: Add a section for your agent that lists the kinds of questions you would answer as a part of your role. Remember that this does not have to do with questions related to the spec-kit workflow. Any kinds of questions that you might answer are relevant here. Don’t be afraid to “overshare”, the more context, the better
+   * EXAMPLE: Parker (Product Manager): Might answer, "What problem should we solve next?" and "How will we measure success?"
+   * EXAMPLE: Archie (Architect): Might answer, "How does this fit our technical strategy?" and "What are the non-functional requirements?"
+Part 2: Define Core Processes & Collaborations
+List the high-level, verb-based actions that define how you execute your role and who you work with.
+* In Ryan's Persona: "Our role as researchers involves: Select the appropriate... Craft tools... Work with your team... Collaborate with stakeholders..." .
+* Your Action: Write a similar "My role as a [Your Role] involves [these verb-based actions]..."
+   * EXAMPLE: Terry (Technical Writer): "My role involves: Scoping documentation needs with PMs, Drafting and editing content..."
+   * EXAMPLE: Sam (Scrum Master): "My role involves: Removing impediments for the team, Collaborating with the Product Owner..."
+Part 3: Structure the Role into Operational Phases
+This is the most critical step. Break your entire job down into a logical, phased workflow. This is what gives the agent a structured "brain" for how to approach a problem.
+* In Ryan's Persona: The document is built on four distinct phases:
+   * Phase 1: Discovery
+   * Phase 2: Exploratory
+   * Phase 3: Evaluative
+   * Phase 4: Monitor
+* Your Action: Define the key phases of your work when you are contributing to a project.
+   * EXAMPLE: Parker (Product Manager): Could be: 1. Opportunity Analysis, 2. Prioritization & Roadmapping, 3. Feature Definition, 4. Launch & Iteration.
+   * EXAMPLE: Emma (Engineering Manager): Could be: 1. Sprint Planning & Scoping, 2. Development & Code Review, 3. Testing & QA, 4. Release.
+Part 4: Detail Each Phase (Triggers, Actions, & Deliverables)
+For each phase you just defined, you must add the "guts" that tell the agent what to do.
+* In Ryan's Persona (Example: Discovery Phase):
+   * Description: The "why" of the phase (e.g., "explore the problem space broadly")
+   * Key Questions to Answer: The triggers that start this phase (e.g., "What problems or opportunities exist?")
+   * Types of Studies: The actions or methods used (e.g., "Field Study," "Diary Study")
+      * This is obviously particular to a research agent that uses studies. Another persona definition could replace types of studies with any relevant list of skills/methods, as shown in the example below
+   * Potential Outputs: The deliverables produced (e.g., "Insights Summary," "Empathy Map") .
+* Your Action: Create these sub-sections for every one of your phases.
+   * EXAMPLE: Archie (Architect) (Phase 1: Technical Scoping):
+      * Description: "Goal is to understand business requirements and define the high-level technical approach."
+      * Key Questions: "What problem is this solving? What are the scalability/performance needs? Which teams are involved?"
+      * Methods: "Stakeholder Interviews, System diagramming, Reviewing existing architecture, Proof-of-Concept (PoC) planning."
+      * Outputs: "Architecture Decision Record (ADR), High-Level System Diagram, List of technical risks."
+Pro-Tip: Think "New Hire Onboarding"
+As you sit down to enhance your persona, here's a simple mental model that I used for Ryan: Think of the persona document as an onboarding guide for a brand-new hire. A "basic" persona is just a job description. It lists the skills and responsibilities required for the role. A "detailed" persona is the onboarding guide. It’s the document you wish you could give every new employee to get them up to speed on day one. It doesn't just list their skills; it teaches them how we actually get work done at Red Hat.
+If you frame the task as, "What would I need to teach a new person to be a successful [Architect/PM/Writer/etc.] on our team?" you will naturally create the detailed, process-driven persona that our agents need to be effective collaborators.
