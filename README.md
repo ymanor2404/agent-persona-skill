@@ -8,9 +8,9 @@ Instead of creating generic job descriptions, this skill guides you through buil
 
 ## What It Does
 
-The **Agent Persona Architect** systematically interviews you and applies a proven **4-Part Enhancement Framework** to create high-quality agent personas:
+The **Agent Persona Architect** systematically interviews you and applies a proven **5-Part Enhancement Framework** to create high-quality agent personas:
 
-### The 4-Part Enhancement Framework
+### The 5-Part Enhancement Framework
 
 1. **Define the Problem Space**
    - What types of questions does this role answer?
@@ -20,11 +20,18 @@ The **Agent Persona Architect** systematically interviews you and applies a prov
    - Identify high-level, verb-based actions that define the role
    - Determine collaboration patterns with other agents/roles
 
-3. **Operational Phases**
+3. **Red Hat Product Context**
+   - Identify the Red Hat product(s) the role works with
+   - Understand product purpose and customer value
+   - Document current backlog and feature priorities
+   - Capture customer needs and pain points
+   - Clarify strategic business alignment
+
+4. **Operational Phases**
    - Break the job into 3-5 logical workflow phases
    - Give each phase a clear, descriptive name
 
-4. **Phase Details**
+5. **Phase Details**
    - For each phase, document:
      - Description (the "why" and purpose)
      - Key Questions to Answer (triggers)
@@ -71,6 +78,23 @@ My role as a [Role] involves:
 - [Verb-based action 1]
 - [Collaboration statements]
 
+## Red Hat Product Context
+
+### Product(s)
+[Red Hat product(s) this role works with]
+
+### Purpose & Value
+[Product purpose and customer value]
+
+### Current Backlog & Priorities
+[Key features and initiatives]
+
+### Customer Needs
+[Customer pain points and requirements]
+
+### Strategic Alignment
+[Business strategy alignment]
+
 ## Operational Phases
 
 ### Phase 1: [Phase Name]
@@ -87,6 +111,7 @@ My role as a [Role] involves:
 A high-quality persona definition:
 - Is specific and actionable, not generic
 - Focuses on "how they work" not just "who they are"
+- Includes detailed Red Hat product context that grounds the role in business reality
 - Includes detailed operational phases with clear triggers, actions, and outputs
 - Provides enough context for the agent to make informed decisions
 - Enables believable and valuable collaboration with other agents
